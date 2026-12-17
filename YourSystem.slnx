@@ -5,6 +5,5 @@
   <Project Path="YourSystem.Api/YourSystem.Api.csproj" />
   <Project Path="YourSystem.Database/YourSystem.Database.csproj" />
   <Project Path="YourSystem.Domain/YourSystem.Domain.csproj" />
-  <Project Path="YourSystem.Models/YourSystem.Models.csproj" />
   <Project Path="YourSystem.Web/YourSystem.Web.csproj" />
 </Solution>
