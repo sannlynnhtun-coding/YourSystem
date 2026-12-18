@@ -21,5 +21,12 @@ namespace YourSystem.Api.Controllers
             var response = _customerService.CustomerList(request);
             return Ok(response);
         }
+
+        [HttpGet("Edit")]
+        public IActionResult CustomerCreate([FromQuery] CustomerEditRequest request)
+        {
+            var response = _customerService.CustomerCreate(request);
+            return Ok(response);
+        }
     }
 }

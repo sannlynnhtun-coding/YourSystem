@@ -53,9 +53,26 @@ public class CustomerService
         return response;
     }
 
-    public void CustomerCreate()
+    public CustomerEditResponse CustomerCreate(CustomerEditRequest request)
     {
+        var item = _db.Customers.FirstOrDefault(x => x.CustomerId == request.CustomerId);
+        if(item is null)
+        {
+            throw new Exception("Customer not found");
+        }
 
+        CustomerEditResponse response = new CustomerEditResponse()
+        {
+            CustomerId = item.CustomerId,
+            CustomerName = item.CustomerName,
+            ContactName = item.ContactName,
+            Address = item.Address,
+            City = item.City,
+            PostalCode = item.PostalCode,
+            Country = item.Country
+        };
+
+        return response;
     }
 
     public void CustomerEdit()
